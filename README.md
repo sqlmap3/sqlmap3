@@ -78,11 +78,11 @@
 ## 📰 Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- 📚 [博通 Jericho+Ramon 与 Tomahawk 技术架构与区别详解](https://sqlmaps.com/2026/10/18/%E5%8D%9A%E9%80%9A-Jericho-Ramon-vs-Tomahawk/) — 2026-10-18
-- 📚 [UVM接口信号同步机制](https://sqlmaps.com/2026/08/19/UVM%E6%8E%A5%E5%8F%A3%E4%BF%A1%E5%8F%B7%E5%90%8C%E6%AD%A5%E6%9C%BA%E5%88%B6/) — 2026-08-19
-- 💡 [UVM调试功能全解析](https://sqlmaps.com/2026/08/19/UVM%E8%B0%83%E8%AF%95%E5%8A%9F%E8%83%BD%E5%85%A8%E8%A7%A3%E6%9E%90/) — 2026-08-19
-- 💡 [UVM Sequence 学习记录](https://sqlmaps.com/2026/08/01/UVM-Sequence%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/) — 2026-08-01
-- 📚 [Common 分解](https://sqlmaps.com/2026/08/01/Common%E5%88%86%E8%A7%A3/) — 2026-08-01<!-- BLOG-POST-LIST:END -->
+- 📚 [AI Fabric 教材（总览与前言）：从验证工程师到架构师](https://sqlmaps.com/2026/12/08/ai-fabric-tb-00-preface/) — 2026-12-08
+- 📚 [AI Fabric 教材第 01 章：交换芯片全景：为什么需要专用架构](https://sqlmaps.com/2026/12/08/ai-fabric-tb-01/) — 2026-12-08
+- 💡 [AI Fabric 教材第 02 章：网络基础速成：硬件工程师的包头课](https://sqlmaps.com/2026/12/08/ai-fabric-tb-02/) — 2026-12-08
+- 💡 [AI Fabric 教材第 03 章：排队论：全书定量分析的数学基础](https://sqlmaps.com/2026/12/08/ai-fabric-tb-03/) — 2026-12-08
+- 📚 [AI Fabric 教材第 04 章：交换结构：共享内存、Crossbar 与 Clos](https://sqlmaps.com/2026/12/08/ai-fabric-tb-04/) — 2026-12-08<!-- BLOG-POST-LIST:END -->
 
 <p align="right"><sub>→ More at [www.sqlmaps.com](https://www.sqlmaps.com/)</sub></p>
 
