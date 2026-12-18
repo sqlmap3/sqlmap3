@@ -78,11 +78,11 @@
 ## 📰 Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📚 [《SystemVerilog 验证方法学手册（VMM）》总览、序言与前言](https://sqlmaps.com/2026/12/18/vmm-00-preface/) — 2026-12-18
 - 📚 [《SystemVerilog 验证（原书第 3 版）》（总览、前言与致谢）：绿皮书完整中文版](https://sqlmaps.com/2026/12/17/sv3-00-preface/) — 2026-12-17
-- 📚 [《使用 SystemVerilog 编写测试平台》（总览、封面与前言）：Janick Bergeron 经典全译本](https://sqlmaps.com/2026/12/16/sv-tb-00-preface/) — 2026-12-16
+- 💡 [《使用 SystemVerilog 编写测试平台》（总览、封面与前言）：Janick Bergeron 经典全译本](https://sqlmaps.com/2026/12/16/sv-tb-00-preface/) — 2026-12-16
 - 💡 [AI Fabric 教材（总览与前言）：从验证工程师到架构师](https://sqlmaps.com/2026/12/08/ai-fabric-tb-00-preface/) — 2026-12-07
-- 💡 [年末总结·二：我为什么不读 PhD 了？——写给那些纠结或是即将开启 PhD 生涯的朋友](https://sqlmaps.com/2026/12/08/%E5%B9%B4%E6%9C%AB%E6%80%BB%E7%BB%93-%E4%BA%8C-%E6%88%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E8%AF%BB-PhD-%E4%BA%86/) — 2026-12-07
-- 📚 [绿皮书 第四章：连接设计与测试平台](https://sqlmaps.com/2026/11/04/%E7%BB%BF%E7%9A%AE%E4%B9%A6-%E7%AC%AC%E5%9B%9B%E7%AB%A0/) — 2026-11-03<!-- BLOG-POST-LIST:END -->
+- 📚 [年末总结·二：我为什么不读 PhD 了？——写给那些纠结或是即将开启 PhD 生涯的朋友](https://sqlmaps.com/2026/12/08/%E5%B9%B4%E6%9C%AB%E6%80%BB%E7%BB%93-%E4%BA%8C-%E6%88%91%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E8%AF%BB-PhD-%E4%BA%86/) — 2026-12-07<!-- BLOG-POST-LIST:END -->
 
 <p align="right"><sub>→ More at [www.sqlmaps.com](https://www.sqlmaps.com/)</sub></p>
 
