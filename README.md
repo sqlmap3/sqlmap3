@@ -78,11 +78,11 @@
 ## 📰 Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📚 [《SystemVerilog 验证（原书第 3 版）》代码示例集与官方教学资料全套中文版（532 例源码 + 习题答案 + 大作业 + 期中真题 + 课件）](https://sqlmaps.com/2026/12/23/sv3-comp-00-overview/) — 2026-12-23
 - 📚 [《SystemVerilog 验证（原书第 1 版）》（总览、序言与前言）：绿皮书第 1 版完整中文版](https://sqlmaps.com/2026/12/18/sv1-00-preface/) — 2026-12-18
-- 📚 [《SystemVerilog 验证方法学手册（VMM）》（总览、序言与前言）：完整中文版](https://sqlmaps.com/2026/12/18/vmm-00-preface/) — 2026-12-18
+- 💡 [《SystemVerilog 验证方法学手册（VMM）》（总览、序言与前言）：完整中文版](https://sqlmaps.com/2026/12/18/vmm-00-preface/) — 2026-12-18
 - 💡 [《SystemVerilog 验证（原书第 3 版）》（总览、前言与致谢）：绿皮书完整中文版](https://sqlmaps.com/2026/12/17/sv3-00-preface/) — 2026-12-17
-- 💡 [《使用 SystemVerilog 编写测试平台》（总览、封面与前言）：Janick Bergeron 经典全译本](https://sqlmaps.com/2026/12/16/sv-tb-00-preface/) — 2026-12-16
-- 📚 [AI Fabric 教材（总览与前言）：从验证工程师到架构师](https://sqlmaps.com/2026/12/08/ai-fabric-tb-00-preface/) — 2026-12-07<!-- BLOG-POST-LIST:END -->
+- 📚 [《使用 SystemVerilog 编写测试平台》（总览、封面与前言）：Janick Bergeron 经典全译本](https://sqlmaps.com/2026/12/16/sv-tb-00-preface/) — 2026-12-16<!-- BLOG-POST-LIST:END -->
 
 <p align="right"><sub>→ More at [www.sqlmaps.com](https://www.sqlmaps.com/)</sub></p>
 
